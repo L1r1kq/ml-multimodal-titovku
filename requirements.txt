@@ -1,0 +1,7 @@
+torch
+torchvision
+transformers
+diffusers
+whisper
+ultralytics
+Pillow
